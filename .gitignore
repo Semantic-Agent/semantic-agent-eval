@@ -1,0 +1,12 @@
+# What an evaluation writes: the items, and the runs with their projects and results.
+/items/
+/results/
+
+# The settings of one machine (paths): never committed.
+/config/eval.local.toml
+
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/

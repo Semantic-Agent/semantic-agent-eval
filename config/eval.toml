@@ -1,0 +1,20 @@
+# The settings of the evaluation. Write what differs on your machine into
+# config/eval.local.toml, in the same form: it wins over this file, and git ignores it.
+# A relative path counts from the folder that holds config/.
+
+[tool]
+# The command that starts semantic-agent: the one that scripts/setup.sh installs, from the wheel in
+# wheels/, into a clean environment of its own.
+command = ["./wheels/.venv/bin/semantic-agent"]
+
+[ontologies]
+# Pizza is in data/. CIDOC-CRM is not copied here, because its file states no licence: get it
+# from https://www.cidoc-crm.org/versions-of-the-cidoc-crm and write where it is.
+crm = ""
+
+# How long one run of an agent may go on. Every task has limits of its own, which
+# "semantic-agent-eval tasks" shows. To change those of a task:
+#
+# [limits.matching]
+# steps = 120
+# seconds = 3600

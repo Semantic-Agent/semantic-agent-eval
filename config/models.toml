@@ -1,0 +1,24 @@
+# The models to evaluate, in semantic-agent's own form. Every evaluated run gets a copy of this
+# file, and nothing of your own ~/.semantic-agent: so a run is the same on every machine.
+#
+# No key is ever written here. It is read from your shell: ANTHROPIC_API_KEY, OPENAI_API_KEY, or
+# the variable that "api_key_env" names.
+
+[models.claude]
+provider = "anthropic"
+model = "claude-opus-5-5"
+effort = "medium"
+
+[models.haiku]
+provider = "anthropic"
+model = "claude-haiku-5-5"
+effort = "medium"
+
+[models.openai]
+provider = "openai"
+model = "gpt-6-luna"
+
+[models.local]
+provider = "openai-compatible"          # a server of your own: vLLM, Ollama
+base_url = "http://localhost:8000/v1"
+model = "the-name-the-server-uses"

@@ -1,0 +1,3 @@
+semantic_agent-0.1.0b1-py3-none-any.whl
+built on 2026-12-16 from commit 963fbedcecc1552ad96ec621d0736193dade1af6, tag v0.1.0-beta.1
+2026-12-16  chore: the version is 0.1.0b1, the first beta
